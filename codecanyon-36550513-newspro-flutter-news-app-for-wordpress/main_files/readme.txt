@@ -1,0 +1,3 @@
+Documentation is available at: https://docs.uixxy.com/docs/newspro-2/
+
+Access to the documentation for NewsPro Setup 3.98 is restricted to verified users only. To gain access, please send your item purchase code to mdmomin322@gmail.com.  Alternatively, you may share your item purchase code via WhatsApp at +8801581721600. Access will be granted instantly or within a few hours at most. Thank you for your understanding.
